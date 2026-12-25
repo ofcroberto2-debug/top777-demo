@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090d18" />
+  <title>Top777 - Jogos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    <a class="brand" href="#" aria-label="Top777">
+      <span class="brand-mark">7</span>
+      <span>TOP<span>777</span></span>
+    </a>
+    <nav class="top-actions">
+      <button class="wallet" id="walletBtn">
+        <span class="coin">T</span>
+        <span><small>Saldo</small><strong id="balanceTop">R$ 1.250,00</strong></span>
+      </button>
+      <button class="btn btn-deposit" id="depositBtn">Depositar</button>
+      <button class="avatar" id="profileBtn" aria-label="Perfil">JR</button>
+    </nav>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <nav>
+      <button class="nav-item active" data-section="Inicio"><span>⌂</span><b>Início</b></button>
+      <button class="nav-item" data-section="Favoritos"><span>★</span><b>Favoritos</b></button>
+      <button class="nav-item" data-section="Recentes"><span>◷</span><b>Recentes</b></button>
+      <button class="nav-item" data-section="Cassino"><span>♠</span><b>Cassino</b></button>
+      <button class="nav-item" data-section="Ao Vivo"><span>●</span><b>Ao Vivo</b></button>
+      <button class="nav-item" data-section="Jogos"><span>◆</span><b>Jogos</b></button>
+    </nav>
+    <div class="support">
+      <span>◎</span>
+      <div><small>Central de ajuda</small><strong>Suporte 24h</strong></div>
+    </div>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">NOVA TEMPORADA</span>
+        <h1>Escolha seu<br /><em>próximo prêmio</em></h1>
+        <p>Diversão a partir de R$ 1,00. Jogue com responsabilidade.</p>
+        <button class="btn btn-primary" id="heroPlay">Jogar agora <span>→</span></button>
+      </div>
+      <div class="jackpot">
+        <small>PRÊMIO GLOBAL</small>
+        <strong id="jackpotValue">R$ 247.891,53</strong>
+        <div class="jackpot-dots"><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-a">7</div>
+        <div class="orb orb-b">★</div>
+        <div class="orb orb-c">◆</div>
+      </div>
+    </section>
+
+    <section class="promo-grid">
+      <article class="promo-card purple">
+        <div><small>BÔNUS DE BOAS-VINDAS</small><h3>Até R$ 500 em créditos</h3></div>
+        <button class="mini-btn" data-toast="Oferta disponível para novo usuário">Ver oferta</button>
+        <span class="promo-gift">7</span>
+      </article>
+      <article class="promo-card cyan">
+        <div><small>MISSÃO DIÁRIA</small><h3>Complete e ganhe bônus</h3></div>
+        <div class="mission">
+          <span><b id="missionCount">3</b>/5</span>
+          <i><b></b></i>
+        </div>
+      </article>
+    </section>
+
+    <section class="games-section">
+      <div class="section-head">
+        <div>
+          <span class="section-kicker">DESTAQUES</span>
+          <h2>Jogos populares</h2>
+        </div>
+        <div class="carousel-actions">
+          <button class="icon-btn" id="prevGames" aria-label="Anterior">‹</button>
+          <button class="icon-btn" id="nextGames" aria-label="Próximo">›</button>
+        </div>
+      </div>
+      <div class="game-grid" id="gameGrid"></div>
+    </section>
+
+    <section class="games-section live-section">
+      <div class="section-head">
+        <div><span class="section-kicker">EM TEMPO REAL</span><h2>Mesas ao vivo</h2></div>
+        <button class="text-btn">Ver todas →</button>
+      </div>
+      <div class="live-grid" id="liveGrid"></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
